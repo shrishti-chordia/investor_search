@@ -15,4 +15,3 @@ A simple frontend application that suggests investors based on sector and countr
 Replace `YOUR_GROQ_API_KEY` in `script.js` with your own Groq API key.
 For security reasons, API keys are not committed to the repository.
 
-⚠️ Note: In production, API keys should be stored securely using a backend or environment variables.
